@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Generated / large artifacts — share these with the fullstack dev
+# as a release zip or via Git LFS, NOT as plain git blobs.
+data/raw/*.csv
+data/embeddings/*.pkl
+models/*.model
+models/*.pkl
+models/*.npy
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,10 @@
+# Core NLP / ML
+numpy<2.0
+pandas>=2.0
+gensim==4.3.3
+spacy==3.7.5
+
+# API
+fastapi>=0.110
+uvicorn[standard]>=0.29
+pydantic>=2.6
